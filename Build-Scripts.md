@@ -1,4 +1,3 @@
-# Build Scripts
 We use Parcel like best way for build extension. [Source code for scripts below](/zen-mode/Whatsapp-Zen-Mode/blob/main/scripts/build.js).
 
 ### Prerequisites
