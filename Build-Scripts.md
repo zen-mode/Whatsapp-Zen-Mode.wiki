@@ -1,4 +1,5 @@
-We use Parcel like best way for build extension.
+# Build Scripts
+We use Parcel like best way for build extension. [Source code for scripts below](/zen-mode/Whatsapp-Zen-Mode/blob/main/scripts/build.js).
 
 ### Prerequisites
 1. Install [Node.js](https://nodejs.org/en/download/) runtime, it comes with npm.
